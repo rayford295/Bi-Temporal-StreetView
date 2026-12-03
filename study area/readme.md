@@ -53,5 +53,5 @@ Please ensure consistent CRS handling when integrating this data with other spat
 If you encounter missing files, unclear annotations, or have questions regarding the study area definition, please feel free to contact:
 
 **Yifan Yang**  
-Email: yyang295@tamu.edu
+Email: yyf990925@gmail.com
 

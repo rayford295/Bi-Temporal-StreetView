@@ -37,5 +37,5 @@ If you find any missing or incomplete code, please feel free to contact:
 
 **Yifan Yang**  
 Texas A&M University – GEAR Lab  
-📧 [yyang295@tamu.edu](mailto:yyang295@tamu.edu)
+📧 [yyf990925@gmail.com](mailto:yyf990925@gmail.com)
 

@@ -28,5 +28,5 @@ Typical contents include:
 For questions regarding figure usage or requests for high-resolution versions, please contact:
 
 **Yifan Yang**  
-Email: yyang295@tamu.edu
+Email: yyf990925@gmail.com
 

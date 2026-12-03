@@ -70,6 +70,8 @@ Session: 360, Level 3, Huntington Place — March 25, 2025, 10:10–11:30 AM
   pages   = {102335},
   year    = {2025},
   doi     = {10.1016/j.compenvurbsys.2025.102335},
+  url     = {https://doi.org/10.1016/j.compenvurbsys.2025.102335},
+  publisher = {Elsevier},
   author  = {Yifan Yang and Lei Zou and Bing Zhou and Daoyang Li and
              Binbin Lin and Joynal Abedin and Mingzheng Yang}
 }
